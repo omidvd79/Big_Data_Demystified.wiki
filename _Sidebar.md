@@ -7,3 +7,5 @@
 [Big Data Demystified Meetup](https://www.meetup.com/Big-Data-Demystified)
 
 [AWS Big Data Demystified Meetup](https://www.meetup.com/AWS-Big-Data-Demystified/)
+
+[Big Data Demystified Slideshare uploads](https://www.slideshare.net/search/slideshow?searchfrom=header&q=big+data+demystified+omid+vahdaty)
