@@ -14,7 +14,7 @@ Some of our online materials (mixed content from several cloud vendor):
 
 Website:
 
-[Big Data Demystified website](https://big-data-demystified.ninja) (under construction)
+[Big Data Demystified website](https://big-data-demystified.ninja) 
 
 Meetups:
 
