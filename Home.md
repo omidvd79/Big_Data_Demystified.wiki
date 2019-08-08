@@ -1,4 +1,6 @@
 Welcome to the Big Data Demystified wiki!
+ 
+[![AWS Big Data Demystified #1.1](https://img.youtube.com/vi/hZHaaUBKxAI/0.jpg)](https://www.youtube.com/watch?v=hZHaaUBKxAI&feature= "AWS Big Data Demystified #1.1") 
 
 We have here working code snippets, code examples, working airflow dags etc.
 
